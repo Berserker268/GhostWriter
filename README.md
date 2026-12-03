@@ -1,4 +1,4 @@
-# 🤖 AI vs Human Text Detector
+# 🤖 GhostWriter
 
 A machine learning project that classifies text as either **AI-generated** or **Human-written** using stylometric and linguistic features — no vectorization, no embeddings, just writing patterns.
 
